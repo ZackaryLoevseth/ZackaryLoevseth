@@ -1,6 +1,5 @@
 <img src="banner-emerald.webp" width="100%" alt="Line drawing of mountains and a river in emerald and gold">
 
-# Hi, I'm Zack
 
 I studied geography at Cal State Northridge, and weather, climate and maps are what I care about most. What drives me is understanding how things work, from the atmosphere to the code that models it.
 
