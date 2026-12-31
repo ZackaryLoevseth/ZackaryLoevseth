@@ -33,7 +33,9 @@ Everything else, with sources, is on [my portfolio](https://zackaryloevseth.gith
 
 ## How I work
 
-I work with AI, in a workflow I designed. I set the direction, the rules and the checks. Within it, the AI does most of the searching and testing and drafts the fixes and reports. I review each one before it goes out, and I take responsibility for the work I share.
+The work here is mine. I choose what to look into, set the rules and the checks, review each report before it goes out, and decide which reports and fixes get submitted. Each one goes out under my name, and I answer for it.
+
+I work with AI, in a workflow I designed. Within it, the AI does most of the searching and testing, writes the code for the fixes and drafts the reports.
 
 For open-source projects, I aim to start with a short report you can reproduce, ask whether a patch would be useful, and follow the project's own rules. If I got something wrong, or it isn't useful to you, tell me. I'd rather hear it.
 
