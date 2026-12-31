@@ -3,7 +3,7 @@
 
 I studied geography at Cal State Northridge, and weather, climate and maps are what I care about most. What drives me is understanding how things work, from the atmosphere to the code that models it.
 
-So I find what's broken in software and science, prove it, and help fix it.
+I find what's broken in software and science, prove it, and help fix it.
 
 ## Some things I helped fix
 
