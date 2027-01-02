@@ -32,11 +32,11 @@ Everything else, with sources, is on [my portfolio](https://zackaryloevseth.gith
 
 ## How I work
 
-The work here is mine. I choose what to look into, set the rules and the checks, review each report before it goes out, and decide which reports and fixes get submitted. Each one goes out under my name, and I answer for it.
+I choose what to look into, set the rules and the checks, and decide what gets submitted. Every report and fix goes out under my name, and I answer for it.
 
-I work with AI, in a workflow I designed. Within it, the AI does most of the searching and testing, writes the code for the fixes and drafts the reports.
+I work with AI, in a workflow I designed. It does most of the searching, testing and coding, and drafts most of the reports. I review each one before it goes out, and I write the ones that should come from me myself.
 
-For open-source projects, I aim to start with a short report you can reproduce, ask whether a patch would be useful, and follow the project's own rules. If I got something wrong, or it isn't useful to you, tell me. I'd rather hear it.
+I aim for short reports you can reproduce, offer a patch when it's useful, and follow each project's own rules. If I got something wrong, tell me and I'll fix it.
 
 ## Say hi
 
